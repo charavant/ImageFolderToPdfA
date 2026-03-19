@@ -1,0 +1,32 @@
+﻿<Project Sdk="Microsoft.NET.Sdk.WindowsDesktop">
+
+	<PropertyGroup>
+		<OutputType>WinExe</OutputType>
+		<TargetFramework>net48</TargetFramework>
+		<UseWindowsForms>true</UseWindowsForms>
+		<LangVersion>latest</LangVersion>
+		<Nullable>disable</Nullable>
+		<ImplicitUsings>disable</ImplicitUsings>
+		<AssemblyName>ImageFolderToPdfA</AssemblyName>
+		<RootNamespace>ImageFolderToPdfA</RootNamespace>
+		<AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+		<GenerateBindingRedirectsOutputType>true</GenerateBindingRedirectsOutputType>
+	</PropertyGroup>
+
+	<ItemGroup>
+		<PackageReference Include="IronOcr" Version="2026.3.3" />
+		<PackageReference Include="IronOcr.Extensions.AdvancedScan" Version="2025.8.36598" />
+		<PackageReference Include="IronOcr.Languages.Greek" Version="2020.11.2" />
+		<PackageReference Include="itext" Version="9.5.0" />
+		<PackageReference Include="itext.bouncy-castle-adapter" Version="9.5.0" />
+		<PackageReference Include="Magick.NET-Q8-AnyCPU" Version="14.11.0" />
+		<PackageReference Include="System.Memory" Version="4.5.5" />
+	</ItemGroup>
+
+	<ItemGroup>
+		<None Include="Assets\icc\sRGB.icc">
+			<CopyToOutputDirectory>Always</CopyToOutputDirectory>
+		</None>
+	</ItemGroup>
+
+</Project>
